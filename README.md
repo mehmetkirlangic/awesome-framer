@@ -19,6 +19,9 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Framer Workspace Skills](https://www.framer.com/updates/workspace-skills) - Write an Agent skill once at the workspace level and reuse it across every project, handy for brand rules, design systems and tone of voice.
+- [Framer Carousel Effect](https://www.framer.com/updates/carousel-effect) - Turns any Stack into a native carousel or slideshow with paging, snapping, swipe gestures and controls you design yourself on the canvas.
+- [Font Switcher](https://www.framer.com/marketplace/plugins/font-switcher/) - New plugin that scans a project and swaps font families or Text Styles in one pass while keeping sizes and other type settings intact.
 - [Created with Framer on Muzli](https://muz.li/inspiration/created-with-framer/) - A regularly refreshed gallery of sites and templates built in Framer, free to browse.
 - [FramerKit](https://www.framer.com/marketplace/plugins/framerkit/) - Plugin with ready-made sections, page templates, themes and linked type styles, updated in November 2026.
 - [Framer plugins and integrations guide by Goodspeed](https://goodspeed.studio/blog/best-plugins-and-integrations-for-framer) - How to connect forms, CRM, analytics and email tools to a Framer site, refreshed in late November 2026.
