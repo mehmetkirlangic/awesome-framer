@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Six ways to use Connectors and Automations in Framer](https://www.framer.com/blog/automations-and-connectors/) - Practical recipes from the Framer team for letting the Agent run recurring site jobs, like weekly reports or Slack deploy notes, through Notion, Slack and Ahrefs connectors.
 - [Framer Workspace Skills](https://www.framer.com/updates/workspace-skills) - Write an Agent skill once at the workspace level and reuse it across every project, handy for brand rules, design systems and tone of voice.
 - [Framer Carousel Effect](https://www.framer.com/updates/carousel-effect) - Turns any Stack into a native carousel or slideshow with paging, snapping, swipe gestures and controls you design yourself on the canvas.
 - [Font Switcher](https://www.framer.com/marketplace/plugins/font-switcher/) - New plugin that scans a project and swaps font families or Text Styles in one pass while keeping sizes and other type settings intact.
