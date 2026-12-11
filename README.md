@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Backup and Restore](https://www.framer.com/marketplace/plugins/backup-and-restore/) - Plugin that saves a snapshot of every page every 10 minutes, even when closed, so you can restore a whole page or just a lost section; paid, with a 7-day free trial.
 - [Framer Localization via MCP](https://www.framer.com/updates/localization-via-mcp) - The Framer MCP now handles localization, so you can translate a site from your own AI tools, alongside upgrades to the built-in AI localization.
 - [Six ways to use Connectors and Automations in Framer](https://www.framer.com/blog/automations-and-connectors/) - Practical recipes from the Framer team for letting the Agent run recurring site jobs, like weekly reports or Slack deploy notes, through Notion, Slack and Ahrefs connectors.
 - [Framer Workspace Skills](https://www.framer.com/updates/workspace-skills) - Write an Agent skill once at the workspace level and reuse it across every project, handy for brand rules, design systems and tone of voice.
