@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Peelable Stickers](https://www.framer.com/marketplace/components/peelable-stickers/) - Free component for a sticker board that visitors can peel and drag around, with paper, vinyl and foil finishes, optional sound and reduced-motion support.
 - [Six ways to manage your Framer site with the Slack Agent](https://www.framer.com/blog/slack-agent-examples/) - Framer team walkthrough of asking the Slack Agent to tweak layouts, update copy, check page performance, flag missing SEO fields and publish without leaving a team thread.
 - [Framer Agent-Friendly Comments](https://www.framer.com/updates/agent-friendly-comments) - Hit "Apply with agent" on a canvas comment and the Agent makes the edit itself; comments now also accept images, filter by branch and reach Automations, the Slack Agent and MCP clients.
 - [NOVAK](https://www.framer.com/marketplace/templates/novak/) - Editorial portfolio template for designers and freelancers with bold type, two home layouts, work, services and journal pages; paid.
