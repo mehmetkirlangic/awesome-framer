@@ -19,6 +19,8 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Framer Agent-Friendly Comments](https://www.framer.com/updates/agent-friendly-comments) - Hit "Apply with agent" on a canvas comment and the Agent makes the edit itself; comments now also accept images, filter by branch and reach Automations, the Slack Agent and MCP clients.
+- [NOVAK](https://www.framer.com/marketplace/templates/novak/) - Editorial portfolio template for designers and freelancers with bold type, two home layouts, work, services and journal pages; paid.
 - [Backup and Restore](https://www.framer.com/marketplace/plugins/backup-and-restore/) - Plugin that saves a snapshot of every page every 10 minutes, even when closed, so you can restore a whole page or just a lost section; paid, with a 7-day free trial.
 - [Framer Localization via MCP](https://www.framer.com/updates/localization-via-mcp) - The Framer MCP now handles localization, so you can translate a site from your own AI tools, alongside upgrades to the built-in AI localization.
 - [Six ways to use Connectors and Automations in Framer](https://www.framer.com/blog/automations-and-connectors/) - Practical recipes from the Framer team for letting the Agent run recurring site jobs, like weekly reports or Slack deploy notes, through Notion, Slack and Ahrefs connectors.
