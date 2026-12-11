@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Six ways to manage your Framer site with the Slack Agent](https://www.framer.com/blog/slack-agent-examples/) - Framer team walkthrough of asking the Slack Agent to tweak layouts, update copy, check page performance, flag missing SEO fields and publish without leaving a team thread.
 - [Framer Agent-Friendly Comments](https://www.framer.com/updates/agent-friendly-comments) - Hit "Apply with agent" on a canvas comment and the Agent makes the edit itself; comments now also accept images, filter by branch and reach Automations, the Slack Agent and MCP clients.
 - [NOVAK](https://www.framer.com/marketplace/templates/novak/) - Editorial portfolio template for designers and freelancers with bold type, two home layouts, work, services and journal pages; paid.
 - [Backup and Restore](https://www.framer.com/marketplace/plugins/backup-and-restore/) - Plugin that saves a snapshot of every page every 10 minutes, even when closed, so you can restore a whole page or just a lost section; paid, with a 7-day free trial.
