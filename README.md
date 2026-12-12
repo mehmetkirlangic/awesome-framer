@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Simmer](https://www.framer.com/marketplace/templates/simmer/) - Paid Shopify store template for cookware brands where choosing a table size from one to eight rescales the products, recipe quantities and kettle sizes, with Framer Commerce sync and agent skills included.
 - [Framer Academy: Automations, Connectors and the Slack Agent](https://www.framer.com/academy/lessons/automations-connectors-slack) - Five-minute video lesson on setting up background automations, wiring in Slack and other tools, and running site tasks from a Slack thread.
 - [Framer Agent Design Controls](https://www.framer.com/updates/agents-design-controls) - Ask the Framer Agent for a visual change and it replies with editable sliders and pickers for spacing, color, type, shadows and transitions inside the chat, and can build custom controls that adjust several layers at once.
 - [Contrast Check](https://www.framer.com/marketplace/plugins/contrast-check/) - Checks text and background colors against WCAG AA right in Framer and suggests a passing text color when contrast falls short.
