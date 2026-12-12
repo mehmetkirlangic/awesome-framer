@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Framer Agent Design Controls](https://www.framer.com/updates/agents-design-controls) - Ask the Framer Agent for a visual change and it replies with editable sliders and pickers for spacing, color, type, shadows and transitions inside the chat, and can build custom controls that adjust several layers at once.
 - [Contrast Check](https://www.framer.com/marketplace/plugins/contrast-check/) - Checks text and background colors against WCAG AA right in Framer and suggests a passing text color when contrast falls short.
 - [Peelable Stickers](https://www.framer.com/marketplace/components/peelable-stickers/) - Free component for a sticker board that visitors can peel and drag around, with paper, vinyl and foil finishes, optional sound and reduced-motion support.
 - [Six ways to manage your Framer site with the Slack Agent](https://www.framer.com/blog/slack-agent-examples/) - Framer team walkthrough of asking the Slack Agent to tweak layouts, update copy, check page performance, flag missing SEO fields and publish without leaving a team thread.
