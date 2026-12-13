@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Mambo3D](https://www.framer.com/marketplace/plugins/mambo3d/) - Plugin for rendering 3D rings, tubes, symbols or your own logo in materials like glass, chrome and stone, with adjustable lights and motion, placed on the canvas as an image. Free to start; Pro adds high-res and code export.
 - [Kinetic Pinboard](https://www.framer.com/marketplace/components/kinetic-pinboard/) - Free corkboard component where visitors drag photos, notes and quotes around while the pushpins swing, reseat and leave small pinholes, with optional pin sounds.
 - [Simmer](https://www.framer.com/marketplace/templates/simmer/) - Paid Shopify store template for cookware brands where choosing a table size from one to eight rescales the products, recipe quantities and kettle sizes, with Framer Commerce sync and agent skills included.
 - [Framer Academy: Automations, Connectors and the Slack Agent](https://www.framer.com/academy/lessons/automations-connectors-slack) - Five-minute video lesson on setting up background automations, wiring in Slack and other tools, and running site tasks from a Slack thread.
