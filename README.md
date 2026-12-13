@@ -19,6 +19,7 @@ Curated by [Mehmet Kırlangıç](https://mehmetkirlangic.co), Art Director & Vis
 ## Latest Updates
 
 ### December 2026
+- [Kolumne](https://www.framer.com/marketplace/templates/kolumne/) - Swiss-grid portfolio template for design studios where each case study recolors the page in its own project palette, with CMS work filters and built-in agent skills (paid).
 - [Mambo3D](https://www.framer.com/marketplace/plugins/mambo3d/) - Plugin for rendering 3D rings, tubes, symbols or your own logo in materials like glass, chrome and stone, with adjustable lights and motion, placed on the canvas as an image. Free to start; Pro adds high-res and code export.
 - [Kinetic Pinboard](https://www.framer.com/marketplace/components/kinetic-pinboard/) - Free corkboard component where visitors drag photos, notes and quotes around while the pushpins swing, reseat and leave small pinholes, with optional pin sounds.
 - [Simmer](https://www.framer.com/marketplace/templates/simmer/) - Paid Shopify store template for cookware brands where choosing a table size from one to eight rescales the products, recipe quantities and kettle sizes, with Framer Commerce sync and agent skills included.
